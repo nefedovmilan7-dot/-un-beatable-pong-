@@ -1,0 +1,7 @@
+res://scenes/main_menu.gd
+res://scenes/main_menu.tscn
+res://new_style_box_flat.tres
+res://scripts/ball.gd
+res://game.tscn
+res://scripts/control.gd
+res://scripts/ai.gd
